@@ -1,6 +1,6 @@
 # Tiny Tapeout project information
 project:
-  title:        "Pump_doubler"      # Project title
+  title:        "tt_um_regulated_pump"      # Project title
   author:       "Isaac Cadena, Sergio Ramirez, Luis Jauregui, Iram Nunez, Adrian Tapia, Marlon Reyes, Sarahi Alvarez, Dylan Gutierrez, Karlos Hernandez, Carlos Montoya,Casandra Anaya, Gerardo Lopez"      # Your name
   discord:      "uwunt7767,astr0k_"      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  "Digital ping pong voltage doubler"      # One line description of what your project does
