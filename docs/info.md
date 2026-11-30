@@ -9,7 +9,7 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-This is a fully analog project. It implements a regulated voltage pump: a voltage
+This is a project made fully by standard cells. It implements a regulated voltage pump: a voltage
 regulator built from an inverter amplifier, which drives a stage of tristate inverters.
 
 The regulator is made of `sky130_fd_sc_hd__inv_16` inverters used as an amplifier. It
